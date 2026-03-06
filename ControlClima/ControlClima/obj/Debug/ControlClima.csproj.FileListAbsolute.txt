@@ -1,0 +1,11 @@
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\bin\Debug\ControlClima.exe.config
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\bin\Debug\ControlClima.exe
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\bin\Debug\ControlClima.pdb
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.csproj.AssemblyReference.cache
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.Form1.resources
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.Properties.Resources.resources
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.csproj.GenerateResource.cache
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.csproj.CoreCompileInputs.cache
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.exe
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.pdb
+C:\Users\Fatima\source\repos\ControlClima\ControlClima\obj\Debug\ControlClima.exe.config
